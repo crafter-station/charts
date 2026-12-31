@@ -1,5 +1,5 @@
-import { blockChar } from "../charsets/block";
-import { ANSI_COLORS, ANSI_RESET, type SparklineOptions } from "../types";
+import { blockChar } from "../charsets/block.js";
+import { ANSI_COLORS, ANSI_RESET, type SparklineOptions } from "../types.js";
 
 function downsample(data: number[], targetWidth: number): number[] {
 	if (data.length <= targetWidth) return data;

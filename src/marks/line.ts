@@ -1,6 +1,6 @@
-import { createBrailleCanvas } from "../charsets/braille";
-import type { Grid } from "../grid";
-import type { Scale } from "../scale";
+import { createBrailleCanvas } from "../charsets/braille.js";
+import type { Grid } from "../grid.js";
+import type { Scale } from "../scale.js";
 
 export function renderLine(
 	grid: Grid,

@@ -49,6 +49,7 @@ foreground colors into the grid.
 bun install
 bun test
 bun run build
+node --test test/node-esm.mjs
 bun run check
 ```
 

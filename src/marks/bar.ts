@@ -1,6 +1,6 @@
-import { BLOCK_CHARS } from "../charsets/block";
-import type { Grid } from "../grid";
-import type { Scale } from "../scale";
+import { BLOCK_CHARS } from "../charsets/block.js";
+import type { Grid } from "../grid.js";
+import type { Scale } from "../scale.js";
 
 export interface BarOptions {
 	direction?: "vertical" | "horizontal";

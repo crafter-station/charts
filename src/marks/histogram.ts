@@ -1,4 +1,4 @@
-import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types";
+import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types.js";
 
 export interface HistogramOptions {
 	bins?: number;

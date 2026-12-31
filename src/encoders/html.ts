@@ -1,5 +1,5 @@
-import type { Grid } from "../grid";
-import { ANSI_COLORS, type AnsiColor } from "../types";
+import type { Grid } from "../grid.js";
+import { ANSI_COLORS, type AnsiColor } from "../types.js";
 
 const COLOR_TO_CSS: Record<string, string> = {
 	red: "#ef4444",
