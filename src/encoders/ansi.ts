@@ -1,5 +1,5 @@
-import type { Grid } from "../grid";
-import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types";
+import type { Grid } from "../grid.js";
+import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types.js";
 
 export function encodeAnsi(grid: Grid): string {
 	const lines: string[] = [];

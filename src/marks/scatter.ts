@@ -1,6 +1,6 @@
-import { createBrailleCanvas } from "../charsets/braille";
-import type { Grid } from "../grid";
-import { linearScale } from "../scale";
+import { createBrailleCanvas } from "../charsets/braille.js";
+import type { Grid } from "../grid.js";
+import { linearScale } from "../scale.js";
 
 export function renderScatter(
 	grid: Grid,

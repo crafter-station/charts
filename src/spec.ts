@@ -1,4 +1,4 @@
-import type { AnsiColor } from "./types";
+import type { AnsiColor } from "./types.js";
 
 export type Charset = "braille" | "block" | "ascii" | "box";
 

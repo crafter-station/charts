@@ -1,6 +1,6 @@
-import type { Grid } from "./grid";
-import type { Scale } from "./scale";
-import type { AxisDef } from "./spec";
+import type { Grid } from "./grid.js";
+import type { Scale } from "./scale.js";
+import type { AxisDef } from "./spec.js";
 
 export function renderYAxis(
 	grid: Grid,

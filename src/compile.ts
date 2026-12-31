@@ -1,15 +1,15 @@
-import { renderXAxis, renderYAxis } from "./axis";
-import { encodeAnsi } from "./encoders/ansi";
-import { encodeHtml } from "./encoders/html";
-import { encodeString } from "./encoders/string";
-import { createGrid, detectWidth } from "./grid";
-import { renderBar } from "./marks/bar";
-import { renderCandlestick } from "./marks/candlestick";
-import { renderLine, renderLineBox } from "./marks/line";
-import { renderScatter } from "./marks/scatter";
-import { autoExtent, linearScale } from "./scale";
-import type { ChartSpec } from "./spec";
-import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "./types";
+import { renderXAxis, renderYAxis } from "./axis.js";
+import { encodeAnsi } from "./encoders/ansi.js";
+import { encodeHtml } from "./encoders/html.js";
+import { encodeString } from "./encoders/string.js";
+import { createGrid, detectWidth } from "./grid.js";
+import { renderBar } from "./marks/bar.js";
+import { renderCandlestick } from "./marks/candlestick.js";
+import { renderLine, renderLineBox } from "./marks/line.js";
+import { renderScatter } from "./marks/scatter.js";
+import { autoExtent, linearScale } from "./scale.js";
+import type { ChartSpec } from "./spec.js";
+import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "./types.js";
 
 const Y_AXIS_WIDTH = 8;
 const X_AXIS_HEIGHT = 2;

@@ -1,5 +1,5 @@
-import type { Grid } from "../grid";
-import type { Scale } from "../scale";
+import type { Grid } from "../grid.js";
+import type { Scale } from "../scale.js";
 
 export interface CandlestickKeys {
 	open: string;

@@ -1,5 +1,5 @@
-import type { Grid } from "../grid";
-import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types";
+import type { Grid } from "../grid.js";
+import { ANSI_COLORS, ANSI_RESET, type AnsiColor } from "../types.js";
 
 /**
  * Default 5-step density ramp. Position 0 is reserved for "value at min" (often
